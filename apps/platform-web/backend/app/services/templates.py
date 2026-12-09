@@ -19,7 +19,7 @@ log = logging.getLogger(__name__)
 # NUEVO (seguro, con fallback)
 from pathlib import Path
 try:
-    from docxtpl import DocxTemplate
+    from docform import DocxTemplate
 except Exception:
     DocxTemplate = None
 
